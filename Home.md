@@ -1,0 +1,1 @@
+Welcome to the bea-post-views-counter wiki!
